@@ -1,0 +1,2 @@
+# Native scaffold limitations
+Native sources are manually authored, not the official template. Builds have not been tested. Android launch scripts require a system Gradle installation (8.14.3); no wrapper JAR is included. iOS requires macOS and XcodeGen (`brew install xcodegen`, then `cd ios && xcodegen generate && pod install`). For official native files, rename the included android and ios folders and run the existing bootstrap script from the root with network access. Verify dependencies and builds before submission. Existing JS features are unchanged.

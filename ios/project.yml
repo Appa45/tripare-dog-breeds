@@ -1,0 +1,16 @@
+name: TripareDogBreeds
+options:
+  deploymentTarget:
+    iOS: '15.1'
+targets:
+  TripareDogBreeds:
+    type: application
+    platform: iOS
+    sources: [TripareDogBreeds]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.triparedogbreeds
+        GENERATE_INFOPLIST_FILE: YES
+    postBuildScripts:
+      - name: Bundle React Native
+        script: '"$SRCROOT/../node_modules/react-native/scripts/react-native-xcode.sh"'

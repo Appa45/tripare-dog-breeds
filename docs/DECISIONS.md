@@ -1,0 +1,2 @@
+# Decisions
+Zustand minimizes boilerplate; AsyncStorage is sufficient for a small read-mostly snapshot. FlashList addresses recycling; 283 rows are modest but nested traits, coat, origin and images make payload richness the main cost. Sequential page fetching bounds concurrency. Size thresholds assume kg and need API verification. Trait thresholds assume a five-point scale. Image cache design: cache thumbnails first, medium on gallery access, avoid large by default; enforce LRU disk budget (proposed 50 MB). Not implemented yet.
